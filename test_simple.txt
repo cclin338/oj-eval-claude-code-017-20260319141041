@@ -1,0 +1,1 @@
+add_user -u admin -p 123456789 -n 管理员 -m admin@example.com
